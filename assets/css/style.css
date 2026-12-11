@@ -1,0 +1,27 @@
+header {
+  align-items: center;
+  background-color: #b4aaaa5d;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 20px;
+}
+
+header nav ul {
+  display: flex;
+  list-style: none;
+  
+}
+
+header nav ul li {
+  margin-left: 20px;
+}
+
+header nav ul li a {
+  color: #1d1b17;
+  text-decoration: none;
+}
+
+header nav ul li a:hover {
+  color: #b39893;
+  font-weight: bold;
+}
