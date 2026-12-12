@@ -1,0 +1,7 @@
+.cabecalho {
+  align-items: center;
+  background-color: #b4aaaa5d;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 20px;
+}

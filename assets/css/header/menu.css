@@ -1,0 +1,19 @@
+.menu-lista {
+  display: flex;
+  list-style: none;
+  
+}
+
+.menu-linha {
+  margin-left: 20px;
+}
+
+.menu-link {
+  color: #1d1b17;
+  text-decoration: none;
+}
+
+.menu-link:hover {
+  color: #b39893;
+  font-weight: bold;
+}
