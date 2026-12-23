@@ -1,0 +1,16 @@
+.sobre {
+  background-color: #f4f4f4;
+  text-align: center;
+  font-family: pacifico, cursive;
+  padding: 0.9rem;
+}
+
+.sobre-titulo {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.sobre-texto {
+  font-size: 1.2rem;
+  line-height: 1.6;
+}
